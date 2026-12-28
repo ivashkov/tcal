@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#1f6fd1"/>
+  <g fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- wheels -->
+    <circle cx="34" cy="82" r="21"/>
+    <circle cx="94" cy="82" r="21"/>
+    <!-- frame: chain stay, seat tube, top tube, down tube, seat stay -->
+    <path d="M34 82 H62 L50 50 H82 L62 82 M34 82 L50 50"/>
+    <!-- fork and handlebar -->
+    <path d="M94 82 L78 38 H90"/>
+    <!-- saddle -->
+    <path d="M50 50 L47 42 M40 41 H55"/>
+  </g>
+  <circle cx="62" cy="82" r="7" fill="#ffd23f"/>
+</svg>

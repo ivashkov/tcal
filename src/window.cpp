@@ -42,6 +42,7 @@ MainWindow::MainWindow(GtkApplication *app, const Options &options) : options_(o
 
     window_ = GTK_WINDOW(gtk_application_window_new(app));
     gtk_window_set_title(window_, "tcal");
+    gtk_window_set_icon_name(window_, "tcal");
     gtk_window_set_default_size(window_, 1150, 800);
     g_signal_connect(window_, "close-request", G_CALLBACK(+[](GtkWindow *, gpointer self) {
                          static_cast<MainWindow *>(self)->cancel_ = true;

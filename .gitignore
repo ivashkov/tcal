@@ -7,3 +7,4 @@ libtcal_core.a
 make_samples
 tcal
 test_core
+install_manifest.txt

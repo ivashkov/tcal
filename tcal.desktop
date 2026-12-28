@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=tcal
+GenericName=Training Calendar
+Comment=Browse routes and totals from .fit activity files
+Exec="/usr/local/bin/tcal"
+Icon=tcal
+Terminal=false
+Categories=Utility;Sports;
+Keywords=fit;cycling;running;training;gps;
+StartupWMClass=tcal

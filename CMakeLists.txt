@@ -30,4 +30,14 @@ add_test(NAME core COMMAND test_core)
 add_executable(make_samples tests/make_samples.cpp)
 target_link_libraries(make_samples PRIVATE tcal_core)
 
+include(GNUInstallDirs)
 install(TARGETS tcal)
+install(FILES data/tcal.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
+# Generated at install time so Exec points into the prefix actually used (--prefix).
+install(CODE "
+  set(TCAL_EXEC \"\${CMAKE_INSTALL_PREFIX}/${CMAKE_INSTALL_BINDIR}/tcal\")
+  configure_file(\"${CMAKE_CURRENT_SOURCE_DIR}/data/tcal.desktop.in\"
+                 \"${CMAKE_CURRENT_BINARY_DIR}/tcal.desktop\" @ONLY)
+  file(INSTALL \"${CMAKE_CURRENT_BINARY_DIR}/tcal.desktop\"
+       DESTINATION \"\${CMAKE_INSTALL_PREFIX}/${CMAKE_INSTALL_DATADIR}/applications\")
+")

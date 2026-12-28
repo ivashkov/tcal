@@ -13,6 +13,16 @@ ctest --test-dir build
 ./build/tcal
 ```
 
+## Install
+
+For your user only, with a start menu entry and icon:
+
+```sh
+cmake --install build --prefix ~/.local
+```
+
+For all users, run `sudo cmake --install build` (installs to `/usr/local`).
+
 ## Use
 
 ```
